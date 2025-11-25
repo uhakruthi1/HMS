@@ -1,0 +1,71 @@
+@{
+    ViewBag.Title = "Dashboard";
+}
+
+<div class="container mt-5">
+    <h2 class="text-center mb-4">Hospital Management System</h2>
+
+    <div class="row g-4">
+
+        <!-- Patients -->
+        <div class="col-md-4">
+            <a href="/Patients/Patient" class="text-decoration-none">
+                <div class="card text-center p-4 shadow-sm">
+                    <h4>Patients</h4>
+                    <p>Manage patient records</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- Doctors -->
+        <div class="col-md-4">
+            <a href="/Doctors/Doctor" class="text-decoration-none">
+                <div class="card text-center p-4 shadow-sm">
+                    <h4>Doctors</h4>
+                    <p>View & manage doctors</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- Schedule Appointment -->
+        <div class="col-md-4">
+            <a href="/Appointments/Appointment" class="text-decoration-none">
+                <div class="card text-center p-4 shadow-sm">
+                    <h4>Schedule Appointment</h4>
+                    <p>Create a new appointment</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- Billing -->
+        <div class="col-md-4">
+            <a href="/Billing/Billing" class="text-decoration-none">
+                <div class="card text-center p-4 shadow-sm">
+                    <h4>Billing</h4>
+                    <p>Generate bills & payments</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- Departments -->
+        <div class="col-md-4">
+            <a href="/Departments/Department" class="text-decoration-none">
+                <div class="card text-center p-4 shadow-sm">
+                    <h4>Departments</h4>
+                    <p>Manage hospital departments</p>
+                </div>
+            </a>
+        </div>
+
+        <!-- Rooms -->
+        <div class="col-md-4">
+            <a href="/Rooms/Room" class="text-decoration-none">
+                <div class="card text-center p-4 shadow-sm">
+                    <h4>Rooms</h4>
+                    <p>Allocate and view rooms</p>
+                </div>
+            </a>
+        </div>
+
+    </div>
+</div>

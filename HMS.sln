@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HMS.Web", "HMS.Web\HMS.Web.csproj", "{20CB4951-3D3D-F71E-8DE1-41337DBAF987}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{20CB4951-3D3D-F71E-8DE1-41337DBAF987}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{20CB4951-3D3D-F71E-8DE1-41337DBAF987}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{20CB4951-3D3D-F71E-8DE1-41337DBAF987}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{20CB4951-3D3D-F71E-8DE1-41337DBAF987}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2BACAA57-FDAD-4971-A042-8BD1EE002527}
+	EndGlobalSection
+EndGlobal
